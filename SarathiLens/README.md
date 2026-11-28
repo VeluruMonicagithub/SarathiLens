@@ -236,42 +236,5 @@ vite-project/
 
 ---
 
-## 📸 Screenshots
-
-*Screenshots can be added after recording the demo video.*
-
----
-
-## 🎬 Demo Video
-
-*A 3-minute YouTube demo video will be linked here.*
-
----
-
-## 📊 Pitch Deck
-
-*The pitch deck PDF will be linked here.*
-
----
-
-## 🏆 Hackathon Submission
-
-This project is submitted to the **Wispr x Scaler Hackathon Round 2**.
-
-**Submission checklist:**
-- [x] Public GitHub repository
-- [x] Working Docker setup (`docker compose up --build`)
-- [x] Application accessible at `http://localhost:5173`
-- [x] No secret API keys required
-- [ ] YouTube demo video (≤3 minutes)
-- [ ] Pitch deck PDF
-
----
-
-## 📄 License
-
-MIT License — see [LICENSE](LICENSE) for details.
-
----
 
 *Built with ❤️ for accessibility and digital inclusion.*
